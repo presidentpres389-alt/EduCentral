@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduCentral</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ============ EN-TÊTE ============ -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fas fa-school"></i>
+                <h1>Classe NS1 - École Secondaire</h1>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="#accueil" class="nav-link active" data-section="accueil">
+                        <i class="fas fa-home"></i> Accueil
+                    </a></li>
+                    <li><a href="#devoirs" class="nav-link" data-section="devoirs">
+                        <i class="fas fa-tasks"></i> Devoirs
+                    </a></li>
+                    <li><a href="#lecons" class="nav-link" data-section="lecons">
+                        <i class="fas fa-book-open"></i> Leçons
+                    </a></li>
+                    <li><a href="#pdf" class="nav-link" data-section="pdf">
+                        <i class="fas fa-file-pdf"></i> Documents PDF
+                    </a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ============ CONTENU PRINCIPAL ============ -->
+    <main class="container">
+        <!-- SECTION ACCUEIL - PHOTO ET MESSAGE -->
+        <section id="accueil" class="active">
+            <div class="welcome-section">
+                <div class="owner-profile">
+                    <div class="owner-photo-container">
+                        <!-- REMPLACER CETTE URL PAR VOTRE PHOTO -->
+                        <img src="images/proprietaire.jpg" 
+                             alt="Photo du propriétaire du site" 
+                             class="owner-photo">
+                    </div>
+                    
+                    <div class="owner-info">
+                        <h2>Bienvenue sur votre plateforme scolaire</h2>
+                        <p class="welcome-message">
+                            <!-- MODIFIER CE MESSAGE -->
+                            Chers élèves,
+
+Je suis ravi de vous accueillir sur ce site dédié à votre réussite scolaire. J’ai constaté qu’il vous était parfois difficile de retrouver les devoirs et les leçons. Ce site a donc été créé pour centraliser toutes les ressources nécessaires à votre apprentissage.
+
+Vous y trouverez l’ensemble des devoirs, des leçons et des documents utiles pour progresser tout au long de l’année. Mon objectif est de rendre votre travail plus accessible, clair et organisé.
+
+N’hésitez pas à explorer les différentes sections et à télécharger les fichiers dont vous avez besoin. Le site sera mis à jour chaque vendredi afin de vous rappeler les devoirs et les leçons pour la semaine suivante.
+
+Ce site a été créé par le fondateur de HK 3D Render Design. Merci pour votre confiance. N’hésitez pas à me donner votre avis afin d’améliorer la plateforme.
+                        </p>
+                        <p class="owner-title">
+                            <!-- MODIFIER CE NOM ET TITRE -->
+                            Etudiant. Henry Sam Jeff - Classe de NS1
+                        </p>
+                    </div>
+
+                    <div class="owner-info">
+                        <h2>Motivation du jour</h2>
+                        <p class="welcome-message">
+                            <!-- MODIFIER CE MESSAGE -->
+                           L’éducation est l’arme la plus puissante que vous pouvez utiliser pour changer le monde.
+                        <p class="owner-title">
+                            <!-- MODIFIER CE NOM ET TITRE -->
+                            Ancien président de l’Afrique du Sud. Nelson Mandela
+                        </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION DEVOIRS -->
+        <section id="devoirs">
+            <h2>Devoirs à faire</h2>
+            <p class="section-intro">Cliquez sur une image pour l'agrandir, puis utilisez le bouton "Télécharger" pour la sauvegarder sur votre appareil.</p>
+            
+            <div class="cards-grid">
+                <!-- DEVOIR 1 - À MODIFIER -->
+                <div class="card">
+                    <!-- REMPLACER CETTE URL PAR VOTRE IMAGE -->
+                    <img src="images/devoir-maths.jpg" 
+                         alt="Devoir de mathématiques" 
+                         class="card-img"
+                         data-modal="maths-devoir">
+                    <div class="card-content">
+                        <!-- MODIFIER LE TITRE -->
+                        <h3>Mathématiques - Géométrie</h3>
+                        <!-- MODIFIER LA DESCRIPTION -->
+                        <p>Exercices sur les théorèmes de Pythagore et Thalès. Inclure toutes les étapes de raisonnement.</p>
+                        <div class="card-meta">
+                            <!-- MODIFIER LA MATIÈRE -->
+                            <span class="subject">Mathématiques</span>
+                            <!-- MODIFIER LA DATE -->
+                            <span class="date">Pour le 18 octobre</span>
+                        </div>
+                        <!-- MODIFIER LE NOM DU FICHIER -->
+                        <button class="btn-download" data-download="devoir-maths.jpg">
+                            <i class="fas fa-download"></i> Télécharger l'image
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- DEVOIR 2 - À MODIFIER -->
+                <div class="card">
+                    <!-- REMPLACER CETTE URL PAR VOTRE IMAGE -->
+                    <img src="images/devoir-francais.jpg" 
+                         alt="Devoir de français" 
+                         class="card-img"
+                         data-modal="francais-devoir">
+                    <div class="card-content">
+                        <!-- MODIFIER LE TITRE -->
+                        <h3>Français - Rédaction</h3>
+                        <!-- MODIFIER LA DESCRIPTION -->
+                        <p>Rédiger un texte argumentatif de 350 mots sur le thème "Les avantages et inconvénients du numérique".</p>
+                        <div class="card-meta">
+                            <!-- MODIFIER LA MATIÈRE -->
+                            <span class="subject">Français</span>
+                            <!-- MODIFIER LA DATE -->
+                            <span class="date">Pour le 20 octobre</span>
+                        </div>
+                        <!-- MODIFIER LE NOM DU FICHIER -->
+                        <button class="btn-download" data-download="devoir-francais.jpg">
+                            <i class="fas fa-download"></i> Télécharger l'image
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- DEVOIR 3 - À MODIFIER -->
+                <div class="card">
+                    <!-- REMPLACER CETTE URL PAR VOTRE IMAGE -->
+                    <img src="images/devoir-histoire.jpg" 
+                         alt="Devoir d'histoire" 
+                         class="card-img"
+                         data-modal="histoire-devoir">
+                    <div class="card-content">
+                        <!-- MODIFIER LE TITRE -->
+                        <h3>Histoire - La Révolution</h3>
+                        <!-- MODIFIER LA DESCRIPTION -->
+                        <p>Préparer une chronologie des événements clés de la Révolution française (1789-1799).</p>
+                        <div class="card-meta">
+                            <!-- MODIFIER LA MATIÈRE -->
+                            <span class="subject">Histoire</span>
+                            <!-- MODIFIER LA DATE -->
+                            <span class="date">Pour le 22 octobre</span>
+                        </div>
+                        <!-- MODIFIER LE NOM DU FICHIER -->
+                        <button class="btn-download" data-download="devoir-histoire.jpg">
+                            <i class="fas fa-download"></i> Télécharger l'image
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- AJOUTER PLUS DE DEVOIRS ICI SI NÉCESSAIRE -->
+                <!-- 
+                <div class="card">
+                    <img src="images/votre-image.jpg" alt="Votre devoir" class="card-img">
+                    <div class="card-content">
+                        <h3>Votre titre</h3>
+                        <p>Votre description</p>
+                        <div class="card-meta">
+                            <span class="subject">Matière</span>
+                            <span class="date">Date</span>
+                        </div>
+                        <button class="btn-download" data-download="nom-fichier.jpg">
+                            <i class="fas fa-download"></i> Télécharger l'image
+                        </button>
+                    </div>
+                </div>
+                -->
+            </div>
+        </section>
+
+        <!-- SECTION LEÇONS -->
+        <section id="lecons">
+            <h2>Leçons à réviser</h2>
+            <p class="section-intro">Téléchargez ces résumés de leçons pour réviser efficacement vos matières.</p>
+            
+            <div class="cards-grid">
+                <!-- LEÇON 1 - À MODIFIER -->
+                <div class="card">
+                    <!-- REMPLACER CETTE URL PAR VOTRE IMAGE -->
+                    <img src="images/lecon-sciences.jpg" 
+                         alt="Leçon de sciences" 
+                         class="card-img"
+                         data-modal="sciences-lecon">
+                    <div class="card-content">
+                        <!-- MODIFIER LE TITRE -->
+                        <h3>Sciences - La Photosynthèse</h3>
+                        <!-- MODIFIER LA DESCRIPTION -->
+                        <p>Processus complet de la photosynthèse, formules chimiques et importance pour la vie sur Terre.</p>
+                        <div class="card-meta">
+                            <!-- MODIFIER LA MATIÈRE -->
+                            <span class="subject">Sciences</span>
+                            <!-- MODIFIER LA DATE -->
+                            <span class="date">Leçon du 10 octobre</span>
+                        </div>
+                        <!-- MODIFIER LE NOM DU FICHIER -->
+                        <button class="btn-download" data-download="lecon-sciences.jpg">
+                            <i class="fas fa-download"></i> Télécharger l'image
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- LEÇON 2 - À MODIFIER -->
+                <div class="card">
+                    <!-- REMPLACER CETTE URL PAR VOTRE IMAGE -->
+                    <img src="images/lecon-geographie.jpg" 
+                         alt="Leçon de géographie" 
+                         class="card-img"
+                         data-modal="geographie-lecon">
+                    <div class="card-content">
+                        <!-- MODIFIER LE TITRE -->
+                        <h3>Géographie - Les Climats</h3>
+                        <!-- MODIFIER LA DESCRIPTION -->
+                        <p>Les différents types de climats dans le monde, leurs caractéristiques et localisations.</p>
+                        <div class="card-meta">
+                            <!-- MODIFIER LA MATIÈRE -->
+                            <span class="subject">Géographie</span>
+                            <!-- MODIFIER LA DATE -->
+                            <span class="date">Leçon du 12 octobre</span>
+                        </div>
+                        <!-- MODIFIER LE NOM DU FICHIER -->
+                        <button class="btn-download" data-download="lecon-geographie.jpg">
+                            <i class="fas fa-download"></i> Télécharger l'image
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- LEÇON 3 - À MODIFIER -->
+                <div class="card">
+                    <!-- REMPLACER CETTE URL PAR VOTRE IMAGE -->
+                    <img src="images/lecon-anglais.jpg" 
+                         alt="Leçon d'anglais" 
+                         class="card-img"
+                         data-modal="anglais-lecon">
+                    <div class="card-content">
+                        <!-- MODIFIER LE TITRE -->
+                        <h3>Anglais - Present Perfect</h3>
+                        <!-- MODIFIER LA DESCRIPTION -->
+                        <p>Formation et utilisation du present perfect, avec exemples et cas particuliers.</p>
+                        <div class="card-meta">
+                            <!-- MODIFIER LA MATIÈRE -->
+                            <span class="subject">Anglais</span>
+                            <!-- MODIFIER LA DATE -->
+                            <span class="date">Leçon du 14 octobre</span>
+                        </div>
+                        <!-- MODIFIER LE NOM DU FICHIER -->
+                        <button class="btn-download" data-download="lecon-anglais.jpg">
+                            <i class="fas fa-download"></i> Télécharger l'image
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- AJOUTER PLUS DE LEÇONS ICI SI NÉCESSAIRE -->
+            </div>
+        </section>
+
+        <!-- SECTION PDF -->
+        <section id="pdf">
+            <h2>Documents PDF à télécharger</h2>
+            <p class="section-intro">Téléchargez ces documents PDF complémentaires pour approfondir vos connaissances.</p>
+            
+            <div class="pdf-section">
+                <div class="pdf-grid">
+                    <!-- PDF 1 - À MODIFIER -->
+                    <div class="pdf-card">
+                        <h3><i class="fas fa-file-pdf"></i> Formulaire de Mathématiques</h3>
+                        <!-- MODIFIER LA DESCRIPTION -->
+                        <p></p>
+                        <!-- MODIFIER LE NOM DU FICHIER -->
+                        <button class="btn-download" data-download="📘 Sciences Sociales _ Histoire – NSI.pdf">
+                            <i class="fas fa-download"></i> Télécharger le PDF
+                        </button>
+                    </div>
+                    
+                    <!-- PDF 2 - À MODIFIER -->
+                    <div class="pdf-card">
+                        <h3><i class="fas fa-file-pdf"></i> Fiche de Rédaction</h3>
+                        <!-- MODIFIER LA DESCRIPTION -->
+                        <p></p>
+                        <!-- MODIFIER LE NOM DU FICHIER -->
+                        <button class="btn-download" data-download="Albert-Camus-lettre-à-son-instituteur.pdf">
+                            <i class="fas fa-download"></i> Télécharger le PDF
+                        </button>
+                    </div>
+                    
+                    <!-- AJOUTER PLUS DE PDF ICI SI NÉCESSAIRE -->
+                    <!--
+                    <div class="pdf-card">
+                        <h3><i class="fas fa-file-pdf"></i> Votre document PDF</h3>
+                        <p>Description de votre document PDF.</p>
+                        <button class="btn-download" data-download="votre-fichier.pdf">
+                            <i class="fas fa-download"></i> Télécharger le PDF
+                        </button>
+                    </div>
+                    -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============ MODAL POUR APERÇU IMAGES ============ -->
+    <div class="modal" id="imageModal">
+        <span class="modal-close" id="modalClose">&times;</span>
+        <img id="modalImage" class="modal-content" src="" alt="Aperçu de l'image">
+    </div>
+
+    <!-- ============ PIED DE PAGE ============ -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Classe de NS1 - École Secondaire. Tous droits réservés.</p>
+            <p>Ce site est destiné exclusivement à un usage éducatif.</p>
+            <p class="signature">HS (Hauts Services) assisté par HK 3D Render Design</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
